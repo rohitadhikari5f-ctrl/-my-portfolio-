@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- EDIT HERE: Replace [Your Name] with your actual name -->
+    <title>Rohit Adhikari | BE (IT) Student Portfolio</title>
+
+    <!-- Google Fonts for clean, modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons (used for small icons next to links and skills) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Link to our CSS file (must be in the same folder as index.html) -->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <!-- ==========================================================
+         1. NAVIGATION BAR (Sticky Top Menu)
+         ========================================================== -->
+    <header class="header">
+        <nav class="nav container">
+            <!-- EDIT HERE: Replace "YN" with your initials and "YourName" with your first name -->
+            <a href="#home" class="nav-logo">
+                <span class="logo-badge">RA</span>
+                <span class="logo-text">Rohit Adhikari</span><span class="logo-accent">.</span>
+            </a>
+
+            <!-- Navigation Links (Each href="#..." jumps to that section below) -->
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ==========================================================
+             2. HOME SECTION (Hero Welcome Area)
+             ========================================================== -->
+        <section class="hero section" id="home">
+            <!-- Decorative glowing background shapes -->
+            <div class="hero-bg-blobs" aria-hidden="true">
+                <div class="blob blob-1"></div>
+                <div class="blob blob-2"></div>
+            </div>
+
+            <div class="container hero-container">
+                <!-- Left Column: Name, Title & Welcome Message -->
+                <div class="hero-data">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>First-Year Student • Learning Web Development</span>
+                    </div>
+
+                    <!-- EDIT HERE: Replace [Your Name] with your real name -->
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Rohit Adhikari</span>
+                    </h1>
+
+                    <h2 class="hero-subtitle">BE (IT) Student</h2>
+
+                    <!-- EDIT HERE: Customize this short welcome message -->
+                    <p class="hero-description">
+                        Welcome to my personal portfolio! I am a first-year Information Technology student 
+                        learning the fundamentals of web development, programming, and building clean websites 
+                        using HTML and CSS.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Contact Me</span>
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Profile Card -->
+                <div class="hero-visual">
+                    <div class="profile-card">
+                        <div class="profile-card-glow" aria-hidden="true"></div>
+                        <div class="profile-card-inner">
+                            <div class="profile-avatar-wrapper">
+                                <div class="profile-avatar-placeholder">
+                                    <div class="avatar-tech-ring"></div>
+                                    <!--
+                                        EDIT HERE TO ADD YOUR PHOTO:
+                                        1. Put your image (e.g., profile.jpg) in the same folder as index.html.
+                                        2. Delete the <i> icon line below and replace it with:
+                                        <img src="profile.jpg" alt="[Your Name]">
+                                    -->
+                                        <img src="rohit.jpg" alt="Rohit Adhikari">
+                                    <i class="fa-solid fa-user avatar-icon" aria-hidden="true"></i>
+                                </div>
+                            </div>
+
+                            <!-- EDIT HERE: Replace [Your Name] and [Your College / City] -->
+                            <div class="profile-info-mini">
+                                <h3 class="profile-name">Rohit Adhikari</h3>
+                                <p class="profile-subtitle">BE (IT) Student</p>
+                                <span class="profile-status-pill">
+                                    <span class="status-indicator"></span>
+                                    <span>Chandigarh University</span>
+                                </span>
+                            </div>
+
+                            <!-- Small Floating Badges -->
+                            <div class="floating-badge badge-top-left">
+                                <i class="fa-brands fa-html5"></i>
+                                <span>FULL STACK WITH  AI</span>
+                            </div>
+
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+             3. ABOUT ME SECTION
+             ========================================================== -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Introduction</span>
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">A quick overview of who I am and what I am currently learning</p>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Left: About Paragraphs -->
+                    <div class="about-content">
+                        <h3 class="about-heading">
+                            First-Year Information Technology Student Exploring Web Development
+                        </h3>
+
+                        <!-- EDIT HERE: Replace the placeholder paragraphs below with your own story -->
+                        <p class="about-text">
+                            Hello! I am <strong>Rohit Adhikari</strong>, a first-year <strong>BE (IT) Student</strong> at 
+                            <strong>Chandigarh University</strong>. I recently started my journey in software 
+                            and web development, and I enjoy turning simple ideas into neat web pages.
+                        </p>
+                        <p class="about-text">
+                            Right now, I am focusing on mastering <strong>HTML</strong>, <strong>CSS</strong>, and 
+                            <strong>programming basics</strong>. As I grow my skills, I plan to build more interactive 
+                            projects and share them right here on this website.
+                        </p>
+                    </div>
+
+                    <!-- Right: Quick Info Cards -->
+                    <div class="about-cards-container">
+                        <div class="about-info-card">
+                            <div class="info-card-icon">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <span class="info-card-label">Course</span>
+                                <h4 class="info-card-val">BE in Information Technology</h4>
+                                <!-- EDIT HERE: Add your college name -->
+                                <span class="info-card-sub">Chandigarh university</span>
+                            </div>
+                        </div>
+
+                        <div class="about-info-card">
+                            <div class="info-card-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <div>
+                                <span class="info-card-label">Current Year</span>
+                                <h4 class="info-card-val">First-Year Student</h4>
+                                <span class="info-card-sub">Building core foundations</span>
+                            </div>
+                        </div>
+
+                        <div class="about-info-card">
+                            <div class="info-card-icon">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <div>
+                                <span class="info-card-label">Currently Learning</span>
+                                <h4 class="info-card-val">HTML, CSS &amp; Coding Basics</h4>
+                                <span class="info-card-sub">Step-by-step practice</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+             4. SKILLS SECTION
+             ========================================================== -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">What I'm Learning</span>
+                    <h2 class="section-title">Skills</h2>
+                    <p class="section-subtitle">Core beginner skills I am practicing as a first-year student</p>
+                </div>
+
+                <!-- EDIT HERE: Copy any .skill-card block below to add more skills later -->
+                <div class="skills-grid">
+
+                    <!-- Skill 1: HTML5 -->
+                    <div class="skill-card">
+                        <div class="skill-icon icon-html">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <h3 class="skill-title">HTML</h3>
+                                <span class="skill-badge">Learning</span>
+                            </div>
+                            <p class="skill-desc">
+                                Structuring clean web pages using headings, paragraphs, links, images, lists, and semantic tags.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Skill 2: CSS3 -->
+                    <div class="skill-card">
+                        <div class="skill-icon icon-css">
+                            <i class="fa-brands fa-css3-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <h3 class="skill-title">CSS</h3>
+                                <span class="skill-badge">Learning</span>
+                            </div>
+                            <p class="skill-desc">
+                                Styling layouts with colors, readable fonts, Flexbox, Grid, rounded cards, and mobile responsiveness.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Skill 3: Programming Basics -->
+                    <div class="skill-card">
+                        <div class="skill-icon icon-code">
+                            <i class="fa-solid fa-terminal"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <h3 class="skill-title">Programming Basics</h3>
+                                <span class="skill-badge">Beginner</span>
+                            </div>
+                            <p class="skill-desc">
+                                Practicing variables, loops, conditions, functions, and basic problem solving in C / Python.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+             5. PROJECTS SECTION (Includes One Placeholder Card)
+             ========================================================== -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">My Work</span>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-subtitle">A space for projects I build while learning web development</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!--
+                        ==================================================
+                        PLACEHOLDER PROJECT CARD
+                        To add more projects later, copy everything from
+                        <article class="project-card"> to </article>
+                        and paste it right below this card.
+                        ==================================================
+                    -->
+                    <article class="project-card">
+                        <div class="project-banner">
+                            <i class="fa-solid fa-laptop-code preview-icon"></i>
+                            <span class="preview-badge">Sample Project</span>
+                        </div>
+
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
+
+                            <!-- EDIT HERE: Replace with your project title -->
+                            <h3 class="project-title">[Project Title Placeholder]</h3>
+
+                            <!-- EDIT HERE: Describe what your project does -->
+                            <p class="project-description">
+                                This is a placeholder project card. Once you build your first project 
+                                (such as a personal portfolio, landing page, or college mini-project), 
+                                replace this text with a short summary of what you created.
+                            </p>
+
+                            <!-- EDIT HERE: Replace href="#" with your live site or GitHub link -->
+                            <div class="project-actions">
+                                <a href="#" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                    <span>View Project</span>
+                                </a>
+                                <a href="#" class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+             6. CONTACT SECTION
+             ========================================================== -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Contact</h2>
+                    <p class="section-subtitle">Feel free to reach out using the links below</p>
+                </div>
+
+                <div class="contact-cards">
+                    
+                    <!-- EDIT HERE: Replace https://linkedin.com/in/your-profile with your actual LinkedIn profile URL -->
+                    <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-value">linkedin.com/in/your-profile</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right contact-arrow"></i>
+                    </a>
+
+                    <!-- EDIT HERE: Replace https://github.com/your-username with your actual GitHub profile URL -->
+                    <a href="https://github.com/rohitadhikari5f-ctrl" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">github</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right contact-arrow"></i>
+                    </a>
+                      <!-- insta url-->
+                    <a href="https://www.instagram.com/rohitadhikaryy617/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Instagram</span>
+                            <span class="contact-value">Instagram</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right contact-arrow"></i>
+                    </a>
+                    
+                    
+
+                 
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================================
+         7. FOOTER
+         ========================================================== -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <!-- EDIT HERE: Replace [Your Name] and the year if needed -->
+            <p class="footer-copy">
+                &copy; 2026 <strong>Rohit Adhikari</strong> • BE (IT) Student Portfolio
+            </p>
+            <a href="#home" class="back-to-top-link">
+                <i class="fa-solid fa-arrow-up"></i>
+                <span>Back to Top</span>
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
